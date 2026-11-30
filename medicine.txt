@@ -1,0 +1,4 @@
+Medicine Name: Paracetamol
+Medicine ID: MED101
+Manufacturing Date: 30-11-2026
+Price: 50 
